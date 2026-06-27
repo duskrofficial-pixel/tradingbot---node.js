@@ -1,0 +1,19 @@
+{
+  "name": "sweep-cisd-signal-bot",
+  "version": "1.0.0",
+  "description": "24/7 Sweep + CISD trading signal bot — Binance Crypto, Bybit Stocks & Gold → Discord alerts",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": ["trading", "signals", "binance", "bybit", "discord", "sweep", "cisd"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "ws": "^8.18.0"
+  }
+}
